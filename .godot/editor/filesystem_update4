@@ -1,2 +1,4 @@
-res://banco.tscn
+res://main.tscn
+res://jugador.gd
+res://main.gd
 res://README.md

@@ -20,8 +20,6 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [display]
 
-window/size/viewport_width=1020
-window/size/viewport_height=570
 window/stretch/mode="canvas_items"
 
 [rendering]

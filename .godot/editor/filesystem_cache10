@@ -1,4 +1,10 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796820092
+::res://::1797497071
 banco.gd::GDScript::6689509712149792398::1796820002::0::1::::<>Node2D<><>0<>0<><>::
-banco.tscn::PackedScene::-1::1796820002::0::1::::<><><>0<>0<><>::res://banco.gd
+banco.tscn::PackedScene::4138330704133918717::1796821077::0::1::::<><><>0<>0<><>::uid://c2kpioibq6igk::::res://banco.gd
+README.md::TextFile::-1::1796821066::0::1::::<><><>0<>0<><>::
+main.tscn::PackedScene::7392820279773846493::1797496992::0::1::::<><><>0<>0<><>::uid://w8rmfwbb23l0::::res://main.gd<>uid://crs18lulnlr01::::res://jugador.gd
+jugador.gd::GDScript::6004848690987173048::1797495200::0::1::::<>CharacterBody2D<><>0<>0<><>::
+node_2d.tscn::PackedScene::6481101892749100877::1797493322::0::1::::<><><>0<>0<><>::
+main.gd::GDScript::1613332940974887303::1797496606::0::1::::<>Node2D<><>0<>0<><>::
+RTS_Crate.png::CompressedTexture2D::1965453413505918427::1797497071::1797497071::1::::<><><>0<>0<>298d964d0c99aae6cc252fdecf7e07ca<>res://.godot/imported/RTS_Crate.png-bd78e6bb9addf4f495a7defe5942ec7f.ctex::

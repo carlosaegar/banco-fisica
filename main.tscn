@@ -1,0 +1,220 @@
+[gd_scene format=3 uid="uid://ddlew1n46fdgn"]
+
+[ext_resource type="Script" uid="uid://w8rmfwbb23l0" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://crs18lulnlr01" path="res://jugador.gd" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://3acy3sdd4ttr" path="res://RTS_Crate.png" id="2_h2yge"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_50pjd"]
+friction = 0.6
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6u4tv"]
+size = Vector2(1152, 40)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_h4xok"]
+friction = 0.8
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hh15x"]
+size = Vector2(400, 20)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cvp34"]
+friction = 0.6
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_adaqd"]
+size = Vector2(260, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6v24v"]
+size = Vector2(180, 60)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_kqj4m"]
+friction = 0.6
+bounce = 0.1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2u8ga"]
+size = Vector2(50, 50)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0xm2m"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_py5m0"]
+friction = 0.3
+bounce = 0.5
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e65yv"]
+size = Vector2(50, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w36i3"]
+size = Vector2(36, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_50pjd"]
+size = Vector2(37, 507)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h4xok"]
+size = Vector2(40, 586)
+
+[node name="Juego" type="Node2D" unique_id=104284403]
+script = ExtResource("1_ig7tw")
+
+[node name="Suelo" type="StaticBody2D" parent="." unique_id=89578109]
+position = Vector2(576, 628)
+physics_material_override = SubResource("PhysicsMaterial_50pjd")
+
+[node name="Forma" type="CollisionShape2D" parent="Suelo" unique_id=150179356]
+position = Vector2(-3, 2)
+shape = SubResource("RectangleShape2D_6u4tv")
+
+[node name="Dibujo" type="ColorRect" parent="Suelo" unique_id=971447021]
+offset_left = -579.0
+offset_top = -17.0
+offset_right = 573.0
+offset_bottom = 23.0
+offset_transform_position = Vector2(-576, -20)
+color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+
+[node name="Rampa" type="StaticBody2D" parent="." unique_id=2000930323]
+position = Vector2(700, 500)
+rotation = -0.29670596
+physics_material_override = SubResource("PhysicsMaterial_h4xok")
+
+[node name="Forma" type="CollisionShape2D" parent="Rampa" unique_id=1446781969]
+position = Vector2(-66.23466, 45.62862)
+shape = SubResource("RectangleShape2D_hh15x")
+
+[node name="Dibujo" type="ColorRect" parent="Rampa" unique_id=1894193426]
+offset_left = -266.084
+offset_top = 35.76745
+offset_right = 133.91599
+offset_bottom = 55.76745
+
+[node name="Plataforma" type="StaticBody2D" parent="." unique_id=1434532338]
+position = Vector2(1008, 500)
+physics_material_override = SubResource("PhysicsMaterial_cvp34")
+
+[node name="Forma" type="CollisionShape2D" parent="Plataforma" unique_id=141409763]
+position = Vector2(-35, 6)
+shape = SubResource("RectangleShape2D_adaqd")
+
+[node name="Dibujo" type="ColorRect" parent="Plataforma" unique_id=1618304367]
+offset_left = -170.0
+offset_top = -4.0
+offset_right = 90.0
+offset_bottom = 16.0
+
+[node name="Meta" type="Area2D" parent="." unique_id=172393718]
+position = Vector2(1030, 500)
+
+[node name="Forma" type="CollisionShape2D" parent="Meta" unique_id=1144321892]
+position = Vector2(-56, -43)
+shape = SubResource("RectangleShape2D_6v24v")
+debug_color = Color(0, 0.6, 0, 0.40392157)
+
+[node name="Dibujo" type="ColorRect" parent="Meta" unique_id=1307197621]
+offset_left = -150.0
+offset_top = -74.0
+offset_right = 30.0
+offset_bottom = -16.0
+color = Color(0.03137255, 0.29411766, 0.07450981, 0.627451)
+
+[node name="Caja" type="RigidBody2D" parent="." unique_id=779105829]
+position = Vector2(120, 583)
+physics_material_override = SubResource("PhysicsMaterial_kqj4m")
+
+[node name="Forma" type="CollisionShape2D" parent="Caja" unique_id=978494344]
+shape = SubResource("RectangleShape2D_2u8ga")
+
+[node name="Dibujo" type="ColorRect" parent="Caja" unique_id=1102116444]
+offset_left = -25.0
+offset_top = -22.0
+offset_right = 25.0
+offset_bottom = 28.0
+
+[node name="RtsCrate" type="Sprite2D" parent="Caja" unique_id=1097869594]
+position = Vector2(0.50000155, 2.249999)
+scale = Vector2(0.09960937, 0.10058596)
+texture = ExtResource("2_h2yge")
+
+[node name="Pendulo" type="Node2D" parent="." unique_id=205767357]
+position = Vector2(0, -20)
+
+[node name="Anclaje" type="StaticBody2D" parent="Pendulo" unique_id=1463918945]
+position = Vector2(330, 390)
+physics_material_override = SubResource("PhysicsMaterial_0xm2m")
+
+[node name="Bola" type="RigidBody2D" parent="Pendulo" unique_id=1516419240]
+position = Vector2(455, 490)
+mass = 3.0
+physics_material_override = SubResource("PhysicsMaterial_py5m0")
+
+[node name="Forma" type="CollisionShape2D" parent="Pendulo/Bola" unique_id=824659942]
+position = Vector2(-109, -83)
+shape = SubResource("RectangleShape2D_e65yv")
+
+[node name="Dibujo" type="ColorRect" parent="Pendulo/Bola" unique_id=2038704]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+
+[node name="Articulacion" type="PinJoint2D" parent="Pendulo" unique_id=245717230]
+position = Vector2(330, 390)
+node_a = NodePath("../Anclaje")
+node_b = NodePath("../Bola")
+
+[node name="Cuerda" type="Line2D" parent="Pendulo" unique_id=364655533]
+width = 4.0
+
+[node name="Jugador" type="CharacterBody2D" parent="." unique_id=438356593]
+position = Vector2(50, 570)
+script = ExtResource("2_0xm2m")
+
+[node name="Forma" type="CollisionShape2D" parent="Jugador" unique_id=1450722757]
+position = Vector2(15, 22.5)
+shape = SubResource("RectangleShape2D_w36i3")
+
+[node name="Dibujo" type="ColorRect" parent="Jugador" unique_id=1375158019]
+offset_left = -3.0
+offset_top = 6.0
+offset_right = 34.0
+offset_bottom = 40.0
+color = Color(1, 0.25882354, 1, 1)
+
+[node name="Etiqueta" type="Label" parent="." unique_id=1874060364]
+offset_left = 14.0
+offset_top = 83.0
+offset_right = 479.0
+offset_bottom = 110.0
+offset_transform_position = Vector2(20, 20)
+text = "Utiliza las flechas para moverte y llevar la caja hasta la meta"
+
+[node name="ParedDrch" type="StaticBody2D" parent="." unique_id=441131369]
+position = Vector2(4, 93)
+
+[node name="Forma" type="CollisionShape2D" parent="ParedDrch" unique_id=1589498497]
+position = Vector2(1114.5, 258.5)
+shape = SubResource("RectangleShape2D_50pjd")
+
+[node name="Dibujo" type="ColorRect" parent="ParedDrch" unique_id=597918982]
+offset_left = 1095.0
+offset_top = 3.0
+offset_right = 1135.0
+offset_bottom = 515.0
+color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+
+[node name="Label" type="Label" parent="." unique_id=925191535]
+offset_left = 950.0
+offset_top = 451.0
+offset_right = 1007.0
+offset_bottom = 474.0
+text = "META"
+
+[node name="ParedIzq" type="StaticBody2D" parent="." unique_id=2056301377]
+position = Vector2(10, 0)
+
+[node name="Forma" type="CollisionShape2D" parent="ParedIzq" unique_id=1918178619]
+position = Vector2(-12, 317)
+shape = SubResource("RectangleShape2D_h4xok")
+
+[node name="Dibujo" type="ColorRect" parent="ParedIzq" unique_id=605541193]
+offset_left = -31.0
+offset_top = 22.0
+offset_right = 9.0
+offset_bottom = 614.0
+color = Color(0.4117647, 0.4117647, 0.4117647, 1)
